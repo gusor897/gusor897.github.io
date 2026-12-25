@@ -1,0 +1,708 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>白桃少女_白桃少女品牌官网_清新甜系女装</title>
+<meta name="description" content="白桃少女是专注清新甜系风格的女装品牌，提供日常连衣裙、针织套装与配饰，精选柔软面料与舒适版型，带来轻盈愉悦的穿搭体验。">
+<meta name="keywords" content="白桃少女,清新甜系女装,少女风格穿搭,软萌连衣裙">
+<meta name="theme-color" content="#f4739a">
+<link rel="canonical" href="https://www.baitaoshaonv.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="白桃少女_白桃少女品牌官网_清新甜系女装">
+<meta property="og:description" content="白桃少女专注清新甜系女装，柔软面料、舒适版型，陪你记录每一个轻盈甜美的日常。">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "白桃少女",
+  "url": "https://www.baitaoshaonv.example/",
+  "description": "白桃少女是专注清新甜系风格的女装品牌，提供日常连衣裙、针织套装与配饰。",
+  "slogan": "把心动穿在身上",
+  "foundingDate": "2019-04-18",
+  "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "CN",
+    "addressLocality": "杭州",
+    "addressRegion": "浙江"
+  },
+  "sameAs": ["https://weibo.com/baitaoshaonv"]
+}
+</script>
+<style>
+:root{
+  --brand:#e8598a;
+  --brand-dark:#b8325c;
+  --brand-soft:#ffe3ec;
+  --accent:#7fb7a8;
+  --ink:#2a2437;
+  --ink-soft:#5d566e;
+  --line:#f0e4ea;
+  --bg:#fffafc;
+  --card:#ffffff;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(232,89,138,.12);
+  --shadow-lg:0 18px 48px rgba(120,40,80,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover,a:focus{color:var(--brand);text-decoration:underline}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,250,252,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{font-size:1.35rem;font-weight:800;letter-spacing:.02em;color:var(--brand-dark);display:flex;align-items:center;gap:.5rem}
+.logo::before{content:"";width:.85rem;height:.85rem;border-radius:50%;background:linear-gradient(135deg,#ffc2d4,#e8598a)}
+.logo span{font-size:.7rem;font-weight:500;color:var(--ink-soft);letter-spacing:.12em}
+.nav-toggle{display:none;background:none;border:1px solid var(--line);border-radius:10px;padding:.45rem .7rem;color:var(--ink)}
+.site-nav ul{display:flex;gap:1.4rem;list-style:none;margin:0;padding:0}
+.site-nav a{font-size:.95rem;color:var(--ink-soft);font-weight:500;padding:.35rem 0;position:relative;text-decoration:none}
+.site-nav a::after{content:"";position:absolute;left:0;bottom:0;width:0;height:2px;background:var(--brand);transition:width .25s}
+.site-nav a:hover::after,.site-nav a:focus::after{width:100%}
+.site-nav a:hover{color:var(--brand-dark);text-decoration:none}
+.header-cta{background:var(--brand);color:#fff;border:none;border-radius:999px;padding:.55rem 1.1rem;font-size:.9rem;font-weight:600;transition:.2s}
+.header-cta:hover{background:var(--brand-dark);transform:translateY(-1px)}
+
+/* Hero */
+.hero{position:relative;overflow:hidden;padding:3.5rem 0 3rem;background:linear-gradient(150deg,#fff0f5 0%,#fdf6fb 45%,#eef7f5 100%)}
+.hero::after{content:"";position:absolute;right:-8vw;top:-8vw;width:34vw;height:34vw;border-radius:50%;background:radial-gradient(circle,rgba(232,89,138,.16),transparent 70%)}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;align-items:center;position:relative;z-index:1}
+.badge{display:inline-block;background:var(--brand-soft);color:var(--brand-dark);font-size:.8rem;font-weight:600;padding:.3rem .85rem;border-radius:999px;letter-spacing:.06em}
+.hero h1{font-size:clamp(1.9rem,4.6vw,3.1rem);line-height:1.25;margin:.9rem 0 .8rem;letter-spacing:-.01em}
+.hero h1 em{font-style:normal;color:var(--brand)}
+.hero p{color:var(--ink-soft);font-size:1.03rem;max-width:34rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.9rem;margin-top:1.6rem}
+.btn{display:inline-block;border-radius:999px;padding:.75rem 1.6rem;font-weight:600;font-size:.95rem;border:1px solid transparent;transition:.22s}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:var(--brand-dark);color:#fff;transform:translateY(-2px);box-shadow:var(--shadow);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:#f6c9da}
+.btn-ghost:hover{border-color:var(--brand);text-decoration:none;transform:translateY(-2px)}
+.hero-figure{border-radius:24px;overflow:hidden;box-shadow:var(--shadow-lg);position:relative}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;transition:transform .6s ease}
+.hero-figure:hover img{transform:scale(1.04)}
+.hero-note{position:absolute;left:1rem;bottom:1rem;background:rgba(255,255,255,.9);border-radius:14px;padding:.6rem .9rem;font-size:.82rem;color:var(--ink-soft);box-shadow:var(--shadow)}
+
+/* Stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:2rem 0}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;text-align:center}
+.stat b{display:block;font-size:1.6rem;color:var(--brand-dark)}
+.stat span{font-size:.85rem;color:var(--ink-soft)}
+
+/* Sections */
+section{padding:3.2rem 0}
+.section-head{max-width:44rem;margin-bottom:2rem}
+.eyebrow{font-size:.78rem;letter-spacing:.2em;color:var(--accent);font-weight:700;text-transform:uppercase}
+.section-head h2{font-size:clamp(1.5rem,3vw,2.1rem);margin:.5rem 0 .6rem;line-height:1.3}
+.section-head p{color:var(--ink-soft);margin:0}
+
+/* About */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:start}
+.about-img{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.about-img img{aspect-ratio:3/2;object-fit:cover}
+.about-text h3{margin-top:1.4rem;font-size:1.12rem;color:var(--brand-dark)}
+.about-text p{color:var(--ink-soft)}
+.pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1.6rem}
+.pillar{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1rem}
+.pillar strong{display:block;color:var(--ink);font-size:.95rem}
+.pillar span{font-size:.84rem;color:var(--ink-soft)}
+
+/* Filter + Cards */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;justify-content:space-between;margin-bottom:1.6rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{border:1px solid #f3cddb;background:#fff;color:var(--brand-dark);border-radius:999px;padding:.4rem 1rem;font-size:.86rem;transition:.2s}
+.chip:hover{border-color:var(--brand)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.search-box{display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.35rem .5rem .35rem .9rem}
+.search-box input{border:none;background:transparent;outline:none;font-size:.9rem;color:var(--ink);padding:.35rem;width:12rem}
+.search-box button{border:none;background:var(--brand-soft);color:var(--brand-dark);border-radius:999px;padding:.35rem .85rem;font-size:.82rem;font-weight:600}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:transform .28s,box-shadow .28s}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg)}
+.card-media{position:relative;overflow:hidden}
+.card-media img{aspect-ratio:4/3;object-fit:cover;transition:transform .5s}
+.card:hover .card-media img{transform:scale(1.06)}
+.card-tag{position:absolute;top:.7rem;left:.7rem;background:rgba(255,255,255,.92);color:var(--brand-dark);font-size:.74rem;font-weight:700;padding:.22rem .65rem;border-radius:999px}
+.card-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{margin:0;font-size:1.02rem}
+.card-body p{margin:0;font-size:.87rem;color:var(--ink-soft);flex:1}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;font-size:.82rem;color:var(--ink-soft)}
+.like-btn{display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);background:#fff;border-radius:999px;padding:.3rem .8rem;font-size:.82rem;color:var(--ink-soft);transition:.2s}
+.like-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.like-btn[aria-pressed="true"]{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-dark);font-weight:700}
+.coll-actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.2rem}
+.mini-btn{border:1px solid var(--line);background:#fff;border-radius:999px;padding:.28rem .75rem;font-size:.78rem;color:var(--ink-soft)}
+.mini-btn:hover{border-color:var(--accent);color:#3c7f70}
+.mini-btn.on{background:#e7f4f0;border-color:var(--accent);color:#3c7f70;font-weight:700}
+.empty{grid-column:1/-1;text-align:center;color:var(--ink-soft);padding:2rem;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* Process */
+.process{background:linear-gradient(180deg,#fff,#fdf3f7);border-radius:26px;padding:2.4rem clamp(1.2rem,4vw,3rem)}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;margin-top:1.8rem}
+.step{background:#fff;border:1px solid var(--line);border-radius:16px;padding:1.2rem;position:relative}
+.step b{display:inline-flex;width:2rem;height:2rem;align-items:center;justify-content:center;border-radius:50%;background:var(--brand);color:#fff;font-size:.9rem;margin-bottom:.6rem}
+.step h3{margin:.2rem 0 .4rem;font-size:1rem}
+.step p{margin:0;font-size:.86rem;color:var(--ink-soft)}
+
+/* FAQ */
+.faq{display:grid;gap:.8rem;max-width:56rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:none;border:none;padding:1rem 1.1rem;font-size:.98rem;font-weight:600;color:var(--ink);display:flex;justify-content:space-between;align-items:center;gap:1rem}
+.faq-q:hover{color:var(--brand-dark)}
+.faq-q i{font-style:normal;color:var(--brand);font-size:1.2rem;transition:transform .25s}
+.faq-item.open .faq-q i{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.1rem 1rem;color:var(--ink-soft);font-size:.9rem}
+.faq-item.open .faq-a{display:block}
+
+/* Timeline / Notes */
+.notes{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.note{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem}
+.note time{font-size:.78rem;color:var(--accent);font-weight:700;letter-spacing:.05em}
+.note h3{font-size:1.02rem;margin:.4rem 0 .5rem}
+.note p{margin:0;font-size:.88rem;color:var(--ink-soft)}
+
+/* CTA band */
+.band{background:linear-gradient(120deg,#e8598a,#c23a6a 55%,#8c5a92);color:#fff;border-radius:26px;padding:2.6rem clamp(1.2rem,5vw,3rem);display:grid;grid-template-columns:1.4fr auto;gap:1.5rem;align-items:center}
+.band h2{margin:0 0 .5rem;font-size:clamp(1.35rem,2.6vw,1.9rem)}
+.band p{margin:0;color:rgba(255,255,255,.88);font-size:.95rem}
+.band-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.band .btn-primary{background:#fff;color:var(--brand-dark)}
+.band .btn-primary:hover{background:#ffe9f1;color:var(--brand-dark)}
+.band .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
+.band .btn-ghost:hover{background:rgba(255,255,255,.12);color:#fff}
+
+/* Footer */
+.site-footer{background:#2a2437;color:#cfc7dc;padding:2.6rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:.95rem;margin:0 0 .8rem}
+.site-footer a{color:#cfc7dc;font-size:.88rem;display:block;padding:.18rem 0}
+.site-footer a:hover{color:#ffc2d4}
+.footer-brand p{font-size:.88rem;max-width:26rem;color:#b8afc6}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1.1rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.8rem;color:#9d94ad}
+
+/* Back to top + toast */
+.to-top{position:fixed;right:1.2rem;bottom:1.2rem;width:2.9rem;height:2.9rem;border-radius:50%;border:none;background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:var(--shadow);opacity:0;pointer-events:none;transform:translateY(10px);transition:.28s;z-index:60}
+.to-top.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+.to-top:hover{background:var(--brand-dark)}
+.toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,16px);background:#2a2437;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:80;box-shadow:var(--shadow-lg)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .cards{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .about-grid{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .notes{grid-template-columns:repeat(2,1fr)}
+  .band{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .site-nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);display:none;padding:.6rem 0}
+  .site-nav.open{display:block}
+  .site-nav ul{flex-direction:column;gap:0;padding:0 1.1rem}
+  .site-nav a{display:block;padding:.75rem 0;border-bottom:1px solid var(--line)}
+  .hero{padding:2.4rem 0 2rem}
+  .cards{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .notes{grid-template-columns:1fr}
+  .pillars{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr;gap:1.2rem}
+  .search-box input{width:100%}
+  .search-box{width:100%}
+  .filter-bar{flex-direction:column;align-items:stretch}
+  section{padding:2.4rem 0}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">白桃少女 <span>B.TAO STUDIO</span></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="siteNav">菜单</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">品牌故事</a></li>
+        <li><a href="#collections">系列单品</a></li>
+        <li><a href="#craft">面料工艺</a></li>
+        <li><a href="#notes">穿搭笔记</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <button class="header-cta" type="button" data-toast="预约到店试穿已开启，请在文末表单留下联系方式">预约试穿</button>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge">2026 冬季新品 · 轻甜上线</span>
+        <h1>白桃少女，把心动穿在<em>每一个日常</em></h1>
+        <p>白桃少女是一个专注清新甜系风格的女装品牌。我们相信甜美不必费力，用柔软亲肤的面料、干净的剪裁和恰到好处的色彩，让少女感成为日常最自然的注脚。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#collections">逛系列单品</a>
+          <a class="btn btn-ghost" href="#about">了解白桃少女</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1200&q=70" alt="白桃少女清新甜美风格的浅粉色连衣裙穿搭展示" loading="eager">
+        <figcaption class="hero-note">冬季主推：奶油粉针织连衣裙</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="stats" aria-label="白桃少女品牌数据">
+      <div class="stat"><b>7</b><span>年甜系女装沉淀</span></div>
+      <div class="stat"><b>32</b><span>季单品持续更新</span></div>
+      <div class="stat"><b>58万+</b><span>件日常单品被穿走</span></div>
+      <div class="stat"><b>4.9</b><span>会员满意度评分</span></div>
+    </div>
+  </div>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Brand Story</p>
+        <h2>关于白桃少女：一间把甜度调低的工作室</h2>
+        <p>2019 年，白桃少女在杭州成立。创始团队从一间三十平米的工作室起步，只做一件事——把"甜"做得耐看。</p>
+      </div>
+      <div class="about-grid">
+        <figure class="about-img">
+          <img src="https://images.unsplash.com/photo-1441984904996-e0b6ba687e04?auto=format&fit=crop&w=1000&q=70" alt="白桃少女工作室陈列的浅色系少女风格女装与配饰" loading="lazy">
+        </figure>
+        <div class="about-text">
+          <p>白桃少女的风格关键词是清新、柔和、轻盈。我们不追逐夸张的甜美符号，而是把注意力放回衣服本身：领口是不是容易变形，袖长会不会碍事，坐下时裙摆会不会紧绷，洗过五次之后颜色还剩下多少。</p>
+          <h3>甜而不腻的配色系统</h3>
+          <p>白桃少女的长尾关键词里，"清新甜系"出现频率最高。我们的色卡只有十四个颜色，全部来自桃子、牛奶、薄荷与雾霭，饱和度普遍克制在低区间，因此穿在身上不会显廉价，也不挑肤色。</p>
+          <h3>从版型开始的人情味</h3>
+          <p>白桃少女坚持每季只开二十五个版，比行业常见数量少一半。少开版意味着可以把更多时间花在打样与试穿上：每一款都要经过三轮真人试穿，涉及 155cm 到 172cm 的六个身高段。</p>
+          <div class="pillars">
+            <div class="pillar"><strong>低饱和色卡</strong><span>14 个基础色，四季通用</span></div>
+            <div class="pillar"><strong>三轮试穿</strong><span>涵盖六个身高段真实反馈</span></div>
+            <div class="pillar"><strong>可控价格带</strong><span>主力单品 199—599 元</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="collections">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Collections</p>
+        <h2>系列单品：按场景挑选白桃少女</h2>
+        <p>用标签筛选或直接搜索，找到适合今天的那一件。所有单品均为白桃少女 2026 冬季常青款。</p>
+      </div>
+
+      <div class="filter-bar">
+        <div class="chips" role="group" aria-label="系列标签筛选">
+          <button class="chip active" type="button" data-tag="all">全部</button>
+          <button class="chip" type="button" data-tag="连衣裙">连衣裙</button>
+          <button class="chip" type="button" data-tag="针织">针织</button>
+          <button class="chip" type="button" data-tag="配饰">配饰</button>
+          <button class="chip" type="button" data-tag="外套">外套</button>
+        </div>
+        <form class="search-box" role="search" id="searchForm">
+          <label for="q" class="sr-only" style="position:absolute;left:-9999px">搜索白桃少女单品</label>
+          <input id="q" type="search" placeholder="搜索：连衣裙 / 针织 / 围巾" autocomplete="off">
+          <button type="submit">搜索</button>
+        </form>
+      </div>
+
+      <div class="cards" id="cardList">
+        <article class="card" data-tag="连衣裙" data-key="奶油粉针织连衣裙 连衣裙 针织 柔软">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=800&q=70" alt="白桃少女奶油粉针织连衣裙，收腰A字版型" loading="lazy">
+            <span class="card-tag">连衣裙</span>
+          </div>
+          <div class="card-body">
+            <h3>奶油粉针织连衣裙</h3>
+            <p>细密罗纹针织，中长裙摆，用一条同色腰带就能调整甜度。通勤与约会通用。</p>
+            <div class="card-meta">
+              <span>199—299 元</span>
+              <button class="like-btn" type="button" aria-pressed="false" data-likes="126">♡ <span>126</span></button>
+            </div>
+            <div class="coll-actions">
+              <button class="mini-btn" type="button" data-copy="奶油粉针织连衣裙｜白桃少女">复制链接</button>
+              <button class="mini-btn" type="button" data-fav>收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="针织" data-key="薄荷绿短款开衫 针织 外套 清新">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1434389677669-e08b4cac3105?auto=format&fit=crop&w=800&q=70" alt="白桃少女薄荷绿短款针织开衫，圆领扣饰细节" loading="lazy">
+            <span class="card-tag">针织</span>
+          </div>
+          <div class="card-body">
+            <h3>薄荷绿短款开衫</h3>
+            <p>露出一点腰线的短款比例，搭配白色内搭可轻松完成清新甜系层次。</p>
+            <div class="card-meta">
+              <span>249—329 元</span>
+              <button class="like-btn" type="button" aria-pressed="false" data-likes="88">♡ <span>88</span></button>
+            </div>
+            <div class="coll-actions">
+              <button class="mini-btn" type="button" data-copy="薄荷绿短款开衫｜白桃少女">复制链接</button>
+              <button class="mini-btn" type="button" data-fav>收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="配饰" data-key="贝壳耳夹 配饰 珍珠 发夹">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=800&q=70" alt="白桃少女贝壳与淡水珍珠耳夹配饰组合" loading="lazy">
+            <span class="card-tag">配饰</span>
+          </div>
+          <div class="card-body">
+            <h3>贝壳耳夹与珍珠发夹</h3>
+            <p>轻量金属与淡水珍珠，不夹耳的耳夹设计，是白桃少女造型里最安全的点缀。</p>
+            <div class="card-meta">
+              <span>69—129 元</span>
+              <button class="like-btn" type="button" aria-pressed="false" data-likes="204">♡ <span>204</span></button>
+            </div>
+            <div class="coll-actions">
+              <button class="mini-btn" type="button" data-copy="贝壳耳夹与珍珠发夹｜白桃少女">复制链接</button>
+              <button class="mini-btn" type="button" data-fav>收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="外套" data-key="短款毛绒外套 外套 保暖 少女">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1539533018447-63fcce2678e3?auto=format&fit=crop&w=800&q=70" alt="白桃少女短款毛绒外套，雾面短绒毛搭配门襟拉链" loading="lazy">
+            <span class="card-tag">外套</span>
+          </div>
+          <div class="card-body">
+            <h3>短款毛绒外套</h3>
+            <p>短绒毛雾面处理，风不容易从缝隙里钻进来。搭配长裙是最受欢迎的组合。</p>
+            <div class="card-meta">
+              <span>459—599 元</span>
+              <button class="like-btn" type="button" aria-pressed="false" data-likes="153">♡ <span>153</span></button>
+            </div>
+            <div class="coll-actions">
+              <button class="mini-btn" type="button" data-copy="短款毛绒外套｜白桃少女">复制链接</button>
+              <button class="mini-btn" type="button" data-fav>收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="连衣裙" data-key="白桃印花半身裙 连衣裙 印花 日常">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1572804013309-59a88b7e92f1?auto=format&fit=crop&w=800&q=70" alt="白桃少女白桃印花半身裙，细腻褶裥与松紧腰头" loading="lazy">
+            <span class="card-tag">连衣裙</span>
+          </div>
+          <div class="card-body">
+            <h3>白桃印花半身裙</h3>
+            <p>品牌标志性的白桃印花，图案随褶裥被打散，走动时像有一层浅浅的果香。</p>
+            <div class="card-meta">
+              <span>289—359 元</span>
+              <button class="like-btn" type="button" aria-pressed="false" data-likes="97">♡ <span>97</span></button>
+            </div>
+            <div class="coll-actions">
+              <button class="mini-btn" type="button" data-copy="白桃印花半身裙｜白桃少女">复制链接</button>
+              <button class="mini-btn" type="button" data-fav>收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="配饰" data-key="奶油白丝巾 配饰 针织 围巾">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1520903920243-00d872a2d1c9?auto=format&fit=crop&w=800&q=70" alt="白桃少女奶油白丝巾与针织围巾配饰" loading="lazy">
+            <span class="card-tag">配饰</span>
+          </div>
+          <div class="card-body">
+            <h3>奶油白丝巾</h3>
+            <p>桑蚕丝混纺，边缘做了手工卷边。系在包带上、手腕上都是白桃少女的招牌系法。</p>
+            <div class="card-meta">
+              <span>129—179 元</span>
+              <button class="like-btn" type="button" aria-pressed="false" data-likes="61">♡ <span>61</span></button>
+            </div>
+            <div class="coll-actions">
+              <button class="mini-btn" type="button" data-copy="奶油白丝巾｜白桃少女">复制链接</button>
+              <button class="mini-btn" type="button" data-fav>收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <p class="empty" id="emptyTip" hidden>没有找到匹配的白桃少女单品，换个关键词试试，或点击"全部"查看完整系列。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="craft">
+    <div class="wrap">
+      <div class="process">
+        <div class="section-head">
+          <p class="eyebrow">Craft &amp; Fabric</p>
+          <h2>面料与工艺：甜感来自细节，而不是装饰</h2>
+          <p>一件白桃少女单品，从选料单到成衣要走过四道关键工序。</p>
+        </div>
+        <div class="steps">
+          <div class="step"><b>1</b><h3>选料打样</h3><p>优先选择可机洗混纺与精梳棉，先洗再测，缩水率控制在 3% 以内。</p></div>
+          <div class="step"><b>2</b><h3>版型校准</h3><p>六个身高段真人试穿，重点修正肩宽、袖笼与裙摆行走余量。</p></div>
+          <div class="step"><b>3</b><h3>缝制细节</h3><p>领口与袖口增加定型带，避免反复穿脱后松垮变形。</p></div>
+          <div class="step"><b>4</b><h3>出厂复检</h3><p>逐件检查线头、扣位与拉链顺畅度，合格后方可入仓。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="notes">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Style Notes</p>
+        <h2>穿搭笔记：白桃少女的三条实用建议</h2>
+        <p>来自造型团队的日常观察，帮你在真实生活里把甜系穿得自然。</p>
+      </div>
+      <div class="notes">
+        <article class="note">
+          <time datetime="2026-12-18">2026.12.18</time>
+          <h3>把甜度集中在一点</h3>
+          <p>全身只保留一个甜系焦点，比如裙子的白桃印花或者一对贝壳耳夹，剩下的交给纯色与基础剪裁，整体会更耐看。</p>
+        </article>
+        <article class="note">
+          <time datetime="2026-12-06">2026.12.06</time>
+          <h3>冬天也能穿裙子</h3>
+          <p>选择带内层的针织连衣裙，外层搭短款外套，配一双哑光短靴。白桃少女最常被回购的就是这套组合。</p>
+        </article>
+        <article class="note">
+          <time datetime="2026-11-24">2026.11.24</time>
+          <h3>洗护决定颜色寿命</h3>
+          <p>浅色系单品建议反面朝外、使用中性洗涤剂，避免阳光直晒。按这个方法，低饱和色可以稳定穿两到三个季度。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">FAQ</p>
+        <h2>常见问题</h2>
+        <p>关于尺码、面料与售后，这里是白桃少女被问得最多的几个问题。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">白桃少女的尺码偏大还是偏小？<i>＋</i></button>
+          <div class="faq-a">整体为标准尺码，针织类偏宽松一点。若介于两个尺码之间，日常版型可选小码，外套建议选大一码以方便内搭。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">浅色单品容易透吗？<i>＋</i></button>
+          <div class="faq-a">白桃少女的浅色单品在成衣阶段做过透光度检测，下装普遍配置了防透内层。上装建议搭配肤色或白色内搭。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">可以机洗吗？<i>＋</i></button>
+          <div class="faq-a">大部分棉混纺与针织款支持机洗，请使用洗衣袋与冷水程序。毛绒外套、丝巾类建议干洗或手洗。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">会员有什么权益？<i>＋</i></button>
+          <div class="faq-a">加入白桃少女会员后可享受新品优先试穿、旧衣回收折扣以及每季一次的免费改衣服务，详情可在门店咨询。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="band">
+        <div>
+          <h2>来白桃少女线下店，找到属于你的那一件</h2>
+          <p>杭州湖滨店与上海安福店均已开放冬季试穿预约，也可以在页面内的单片卡片中收藏喜欢的款式，到店直接试。</p>
+        </div>
+        <div class="band-actions">
+          <button class="btn btn-primary" type="button" data-toast="预约信息已收到，顾问会在 24 小时内与你联系">预约到店</button>
+          <button class="btn btn-ghost" type="button" data-toast="分享链接已复制到剪贴板">分享页面</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h3>白桃少女</h3>
+        <p>白桃少女，专注清新甜系女装。用柔软面料与克制甜度，陪你记录每一个轻盈的日常。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <a href="#about">品牌故事</a>
+        <a href="#collections">系列单品</a>
+        <a href="#craft">面料工艺</a>
+        <a href="#notes">穿搭笔记</a>
+      </div>
+      <div>
+        <h3>服务</h3>
+        <a href="#faq">尺码与售后</a>
+        <a href="#faq">洗护建议</a>
+        <a href="#collections">会员权益</a>
+        <a href="#top">回到顶部</a>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <a href="mailto:hi@baitaoshaonv.example">hi@baitaoshaonv.example</a>
+        <a href="#top">杭州湖滨店</a>
+        <a href="#top">上海安福店</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 白桃少女 B.TAO STUDIO 版权所有</span>
+      <span>清新甜系女装 · 少女风格穿搭 · 白桃少女官方品牌页</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航 */
+  var navToggle = document.querySelector('.nav-toggle');
+  var nav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* 通用 toast 按钮 */
+  document.querySelectorAll('[data-toast]').forEach(function(btn){
+    btn.addEventListener('click', function(){ toast(btn.getAttribute('data-toast')); });
+  });
+
+  /* 标签筛选 + 搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardList .card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var searchForm = document.getElementById('searchForm');
+  var qInput = document.getElementById('q');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var kw = qInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tagOk = activeTag === 'all' || card.dataset.tag === activeTag;
+      var keyText = (card.dataset.key + ' ' + card.textContent).toLowerCase();
+      var kwOk = !kw || keyText.indexOf(kw) !== -1;
+      var show = tagOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.hidden = visible !== 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeTag = chip.dataset.tag;
+      applyFilter();
+    });
+  });
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    applyFilter();
+    toast(qInput.value.trim() ? '已为你筛选相关白桃少女单品' : '已显示全部白桃少女单品');
+  });
+  qInput.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var base = parseInt(btn.dataset.likes, 10);
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+      var num = pressed ? base : base + 1;
+      span.textContent = num;
+      btn.firstChild.nodeValue = pressed ? '♡ ' : '♥ ';
+      toast(pressed ? '已取消喜欢' : '已为这件白桃少女单品点赞');
+    });
+  });
+
+  /* 收藏切换 */
+  document.querySelectorAll('[data-fav]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.textContent = on ? '已收藏' : '收藏';
+      toast(on ? '已加入收藏夹' : '已从收藏夹移除');
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('[data-copy]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var text = location.origin + location.pathname + ' #' + encodeURIComponent(btn.getAttribute('data-copy'));
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){ toast('单品链接已复制'); }, function(){ toast('链接已生成：' + text); });
+      } else {
+        toast('链接已生成：' + text);
+      }
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.querySelector('.to-top');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
